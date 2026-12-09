@@ -576,9 +576,10 @@ function renderModeCard(modeId, title, subtitle, iconName, iconStyle, disabled) 
 }
 
 function bindMainMenuEvents(selectedPool, weaknesses) {
-  // Persistencia de apertura/cierre de <details>
+// Persistencia de apertura/cierre de <details> (evita bucle infinito en WebKit/Safari)
   const detailsEl = document.getElementById('islands-details');
   detailsEl?.addEventListener('toggle', () => {
+    if (detailsEl.open === State.prefs.isIslandsMenuOpen) return;
     State.prefs = Storage.updatePrefs({ isIslandsMenuOpen: detailsEl.open });
     renderMainMenu();
     window.lucide?.createIcons();

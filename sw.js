@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hangul-flow-v1';
+const CACHE_NAME = 'hangul-flow-v2';
 
 const PRECACHE_ASSETS = [
   './',
