@@ -1,0 +1,25 @@
+{
+  "name": "Hangul Flow · Coreano de Supervivencia",
+  "short_name": "Hangul Flow",
+  "description": "PWA de adquisición acelerada de coreano de supervivencia para viajes (TOPIK I / A1-A2) optimizada para iPadOS.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8FAFC",
+  "theme_color": "#F8FAFC",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
