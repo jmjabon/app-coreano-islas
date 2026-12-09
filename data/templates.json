@@ -1,0 +1,186 @@
+[
+  {
+    "id": "tpl_01",
+    "tag": "Petición directa",
+    "pattern": "{slot} 주세요",
+    "romPattern": "{slot} juseyo",
+    "esPattern": "Por favor, deme {slot}",
+    "explanation": "La fórmula más útil de Corea: coloca cualquier sustantivo o cantidad delante de 주세요.",
+    "categories": [
+      {
+        "name": "Bebidas y Café",
+        "items": [
+          { "ko": "물 한 병", "rom": "mul han byeong", "es": "una botella de agua" },
+          { "ko": "아이스 아메리카노", "rom": "aiseu amerikano", "es": "un americano helado" },
+          { "ko": "아이스 라떼", "rom": "aiseu latte", "es": "un café con leche frío" },
+          { "ko": "맥주 두 병", "rom": "maekju du byeong", "es": "dos botellas de cerveza" }
+        ]
+      },
+      {
+        "name": "Restaurante y Mesa",
+        "items": [
+          { "ko": "메뉴판", "rom": "menyupan", "es": "la carta / el menú" },
+          { "ko": "물티슈", "rom": "multisyu", "es": "toallitas húmedas" },
+          { "ko": "젓가락", "rom": "jeotgarak", "es": "unos palillos" },
+          { "ko": "김치 좀 더", "rom": "gimchi jom deo", "es": "un poco más de kimchi" }
+        ]
+      },
+      {
+        "name": "Tienda 24h (CU/GS25)",
+        "items": [
+          { "ko": "비닐봉투", "rom": "binilbongtu", "es": "una bolsa de plástico" },
+          { "ko": "영수증", "rom": "yeongsujeung", "es": "el ticket / recibo" },
+          { "ko": "나무젓가락", "rom": "namujeotgarak", "es": "palillos desechables" },
+          { "ko": "빨대", "rom": "ppaldae", "es": "una pajita / popote" }
+        ]
+      },
+      {
+        "name": "Transporte y Tickets",
+        "items": [
+          { "ko": "티머니 카드", "rom": "timeoni kadeu", "es": "una tarjeta T-money" },
+          { "ko": "서울역 표 한 장", "rom": "seoullyeok pyo han jang", "es": "un billete a Estación de Seúl" },
+          { "ko": "지도", "rom": "jido", "es": "un mapa" },
+          { "ko": "환승표", "rom": "hwanseungpyo", "es": "un billete de transbordo" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tpl_02",
+    "tag": "Ubicación (Batchim 이/가)",
+    "pattern": "{slot:이/가} 어디예요?",
+    "romPattern": "{slot}-i/ga eodiyeyo?",
+    "esPattern": "¿Dónde está {slot}?",
+    "explanation": "Añade automáticamente 이 tras consonante (화장실이) o 가 tras vocal (출구가).",
+    "categories": [
+      {
+        "name": "Estaciones y Transporte",
+        "items": [
+          { "ko": "지하철역", "rom": "jihacheollyeok", "es": "la estación de metro" },
+          { "ko": "버스 정류장", "rom": "beoseu jeongnyujang", "es": "la parada de autobús" },
+          { "ko": "택시 승강장", "rom": "taeksi seunggangjang", "es": "la parada de taxis" },
+          { "ko": "매표소", "rom": "maepyoso", "es": "la taquilla de billetes" }
+        ]
+      },
+      {
+        "name": "Servicios Básicos",
+        "items": [
+          { "ko": "화장실", "rom": "hwajangsil", "es": "el baño" },
+          { "ko": "약국", "rom": "yakguk", "es": "la farmacia" },
+          { "ko": "편의점", "rom": "pyeonuijeom", "es": "la tienda 24h" },
+          { "ko": "환전소", "rom": "hwanjeonso", "es": "la casa de cambio" }
+        ]
+      },
+      {
+        "name": "Aeropuerto y Hotel",
+        "items": [
+          { "ko": "탑승구", "rom": "tapseunggu", "es": "la puerta de embarque" },
+          { "ko": "수하물 찾는 곳", "rom": "suhamul chatneun got", "es": "la recogida de equipajes" },
+          { "ko": "프런트", "rom": "peureonteu", "es": "la recepción" },
+          { "ko": "엘리베이터", "rom": "ellibeiteo", "es": "el ascensor" }
+        ]
+      },
+      {
+        "name": "Turismo y Compras",
+        "items": [
+          { "ko": "경복궁", "rom": "gyeongbokgung", "es": "el palacio Gyeongbokgung" },
+          { "ko": "탈의실", "rom": "taruisil", "es": "el probador" },
+          { "ko": "계산대", "rom": "gyesandae", "es": "la caja para pagar" },
+          { "ko": "물품보관함", "rom": "mulpumbogwanham", "es": "las taquillas / lockers" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tpl_03",
+    "tag": "Destino Taxi/Ruta (Batchim 으로/로)",
+    "pattern": "{slot:으로/로} 가 주세요",
+    "romPattern": "{slot}-(eu)ro ga juseyo",
+    "esPattern": "Por favor, lléveme hacia {slot}",
+    "explanation": "Usa 으로 tras consonante (명동으로) y 로 tras vocal o batchim ㄹ (호텔로, 시내로).",
+    "categories": [
+      {
+        "name": "Barrios Populares de Seúl",
+        "items": [
+          { "ko": "명동", "rom": "myeongdong", "es": "Myeongdong" },
+          { "ko": "홍대입구", "rom": "hongdaeipgu", "es": "la entrada de Hongdae" },
+          { "ko": "강남역", "rom": "gangnamyeok", "es": "la estación de Gangnam" },
+          { "ko": "이태원", "rom": "itaewon", "es": "Itaewon" }
+        ]
+      },
+      {
+        "name": "Alojamiento y Terminales",
+        "items": [
+          { "ko": "이 호텔", "rom": "i hotel", "es": "este hotel" },
+          { "ko": "인천공항", "rom": "incheongonghang", "es": "el aeropuerto de Incheon" },
+          { "ko": "서울역", "rom": "seoullyeok", "es": "la estación de Seúl" },
+          { "ko": "고속터미널", "rom": "gosokteomineol", "es": "la terminal de buses exprés" }
+        ]
+      },
+      {
+        "name": "Puntos Turísticos",
+        "items": [
+          { "ko": "남산타워", "rom": "namsantawo", "es": "la Torre Namsan" },
+          { "ko": "북촌 한옥마을", "rom": "bukchon hanokmaeul", "es": "la aldea Hanok de Bukchon" },
+          { "ko": "광장시장", "rom": "gwangjangsijang", "es": "el mercado Gwangjang" },
+          { "ko": "동대문", "rom": "dongdaemun", "es": "Dongdaemun" }
+        ]
+      },
+      {
+        "name": "Indicaciones al Conductor",
+        "items": [
+          { "ko": "오른쪽", "rom": "oreunjjok", "es": "la derecha" },
+          { "ko": "왼쪽", "rom": "oenjjok", "es": "la izquierda" },
+          { "ko": "앞쪽", "rom": "apjjok", "es": "adelante / de frente" },
+          { "ko": "시내", "rom": "sinae", "es": "el centro de la ciudad" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tpl_04",
+    "tag": "Alergias y Exclusiones (Batchim 은/는)",
+    "pattern": "{slot:은/는} 빼 주세요",
+    "romPattern": "{slot}-eun/neun ppae juseyo",
+    "esPattern": "Por favor, quítele {slot}",
+    "explanation": "Imprescindible en restaurantes: añade 은 tras consonante (땅콩은) o 는 tras vocal (고기는).",
+    "categories": [
+      {
+        "name": "Condimentos y Picante",
+        "items": [
+          { "ko": "고추", "rom": "gochu", "es": "el chile / guindilla" },
+          { "ko": "고춧가루", "rom": "gochutgaru", "es": "el pimentón picante" },
+          { "ko": "마늘", "rom": "maneul", "es": "el ajo" },
+          { "ko": "고수", "rom": "gosu", "es": "el cilantro" }
+        ]
+      },
+      {
+        "name": "Carnes y Derivados",
+        "items": [
+          { "ko": "고기", "rom": "gogi", "es": "la carne" },
+          { "ko": "돼지고기", "rom": "dwaejigogi", "es": "el cerdo" },
+          { "ko": "소고기", "rom": "sogogi", "es": "la ternera" },
+          { "ko": "햄", "rom": "haem", "es": "el jamón" }
+        ]
+      },
+      {
+        "name": "Alérgenos Comunes",
+        "items": [
+          { "ko": "땅콩", "rom": "ttangkong", "es": "los cacahuetes" },
+          { "ko": "새우", "rom": "saeu", "es": "las gambas / camarones" },
+          { "ko": "계란", "rom": "gyeran", "es": "el huevo" },
+          { "ko": "우유", "rom": "uyu", "es": "la leche" }
+        ]
+      },
+      {
+        "name": "Bebidas y Extras",
+        "items": [
+          { "ko": "얼음", "rom": "eoreum", "es": "el hielo" },
+          { "ko": "시럽", "rom": "sireop", "es": "el sirope / azúcar" },
+          { "ko": "휘핑크림", "rom": "hwipingkeurim", "es": "la nata montada" },
+          { "ko": "파", "rom": "pa", "es": "la cebolleta" }
+        ]
+      }
+    ]
+  }
+]

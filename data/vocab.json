@@ -1,0 +1,290 @@
+[
+  {
+    "id": "lub_01",
+    "island": "lubricante",
+    "ko": "실례합니다, 잠깐만요.",
+    "pron": "실례함니다, 잠깐만요.",
+    "rom": "sillyehamnida, jamkkanmanyo.",
+    "es": "Disculpe, un momento por favor.",
+    "chunks": ["실례합니다,", "잠깐만요."],
+    "cloze": null
+  },
+  {
+    "id": "lub_02",
+    "island": "lubricante",
+    "ko": "조금 천천히 말해 주세요.",
+    "pron": "조금 천처니 말해 주세요.",
+    "rom": "jogeum cheoncheonhi malhae juseyo.",
+    "es": "Por favor, hable un poco más despacio.",
+    "chunks": ["조금", "천천히", "말해 주세요."],
+    "cloze": null
+  },
+  {
+    "id": "lub_03",
+    "island": "lubricante",
+    "ko": "한국어를 잘 못해요.",
+    "pron": "한구거를 잘 모태요.",
+    "rom": "hangugeoreul jal motaeyo.",
+    "es": "No hablo bien coreano.",
+    "chunks": ["한국어를", "잘", "못해요."],
+    "cloze": {
+      "stem": "한국어",
+      "target": "를",
+      "distractors": ["을", "는", "가"]
+    }
+  },
+  {
+    "id": "aer_01",
+    "island": "aeropuerto",
+    "ko": "공항철도는 어디에서 타요?",
+    "pron": "공항철또는 어디에서 타요?",
+    "rom": "gonghangcheoldoneun eodieseo tayo?",
+    "es": "¿Dónde se toma el tren del aeropuerto (AREX)?",
+    "chunks": ["공항철도는", "어디에서", "타요?"],
+    "cloze": {
+      "stem": "공항철도",
+      "target": "는",
+      "distractors": ["은", "를", "에"]
+    }
+  },
+  {
+    "id": "aer_02",
+    "island": "aeropuerto",
+    "ko": "유심 카드를 사고 싶어요.",
+    "pron": null,
+    "rom": "yusim kadeureul sago sipeoyo.",
+    "es": "Quiero comprar una tarjeta SIM.",
+    "chunks": ["유심 카드를", "사고 싶어요."],
+    "cloze": {
+      "stem": "카드",
+      "target": "를",
+      "distractors": ["을", "가", "는"]
+    }
+  },
+  {
+    "id": "met_01",
+    "island": "metro_bus",
+    "ko": "티머니 카드를 충전하고 싶어요.",
+    "pron": null,
+    "rom": "timeoni kadeureul chungjeonhago sipeoyo.",
+    "es": "Quiero recargar la tarjeta T-money.",
+    "chunks": ["티머니 카드를", "충전하고 싶어요."],
+    "cloze": {
+      "stem": "카드",
+      "target": "를",
+      "distractors": ["을", "이", "에"]
+    }
+  },
+  {
+    "id": "met_02",
+    "island": "metro_bus",
+    "ko": "화장실이 어디예요?",
+    "pron": "화장시리 어디예요?",
+    "rom": "hwajangsil-i eodiyeyo?",
+    "es": "¿Dónde está el baño?",
+    "chunks": ["화장실이", "어디예요?"],
+    "cloze": {
+      "stem": "화장실",
+      "target": "이",
+      "distractors": ["가", "을", "에서"]
+    }
+  },
+  {
+    "id": "met_03",
+    "island": "metro_bus",
+    "ko": "이 버스는 명동에 가요?",
+    "pron": null,
+    "rom": "i beoseuneun myeongdonge gayo?",
+    "es": "¿Este autobús va a Myeongdong?",
+    "chunks": ["이 버스는", "명동에", "가요?"],
+    "cloze": {
+      "stem": "명동",
+      "target": "에",
+      "distractors": ["에서", "을", "는"]
+    }
+  },
+  {
+    "id": "ktx_01",
+    "island": "ktx_taxi",
+    "ko": "서울역으로 가 주세요.",
+    "pron": "서울려그로 가 주세요.",
+    "rom": "seoullyeogeuro ga juseyo.",
+    "es": "Por favor, lléveme a la estación de Seúl.",
+    "chunks": ["서울역으로", "가 주세요."],
+    "cloze": {
+      "stem": "서울역",
+      "target": "으로",
+      "distractors": ["로", "에", "을"]
+    }
+  },
+  {
+    "id": "ktx_02",
+    "island": "ktx_taxi",
+    "ko": "부산행 표 두 장 주세요.",
+    "pron": null,
+    "rom": "busanhaeng pyo du jang juseyo.",
+    "es": "Dos billetes con destino a Busan, por favor.",
+    "chunks": ["부산행 표", "두 장", "주세요."],
+    "cloze": null
+  },
+  {
+    "id": "hot_01",
+    "island": "hotel",
+    "ko": "체크인하고 싶어요.",
+    "pron": "체크이나고 시퍼요.",
+    "rom": "chekeuinhago sipeoyo.",
+    "es": "Quiero hacer el check-in.",
+    "chunks": ["체크인하고", "싶어요."],
+    "cloze": null
+  },
+  {
+    "id": "hot_02",
+    "island": "hotel",
+    "ko": "짐을 좀 맡길 수 있어요?",
+    "pron": "지믈 좀 맡낄 수 이써요?",
+    "rom": "jimeul jom matgil su isseoyo?",
+    "es": "¿Puedo dejar el equipaje en consigna?",
+    "chunks": ["짐을", "좀", "맡길 수 있어요?"],
+    "cloze": {
+      "stem": "짐",
+      "target": "을",
+      "distractors": ["를", "이", "은"]
+    }
+  },
+  {
+    "id": "res_01",
+    "island": "restaurante",
+    "ko": "두 명 자리 있어요?",
+    "pron": "두 명 자리 이써요?",
+    "rom": "du myeong jari isseoyo?",
+    "es": "¿Hay mesa para dos personas?",
+    "chunks": ["두 명", "자리", "있어요?"],
+    "cloze": null
+  },
+  {
+    "id": "res_02",
+    "island": "restaurante",
+    "ko": "삼겹살 이인분 주세요.",
+    "pron": "삼겹쌀 이인분 주세요.",
+    "rom": "samgyeopsal iinbun juseyo.",
+    "es": "Por favor, pónganos dos raciones de samgyeopsal.",
+    "chunks": ["삼겹살", "이인분", "주세요."],
+    "cloze": null
+  },
+  {
+    "id": "res_03",
+    "island": "restaurante",
+    "ko": "반찬 좀 더 주세요.",
+    "pron": null,
+    "rom": "banchan jom deo juseyo.",
+    "es": "Por favor, tráiganos un poco más de guarnición.",
+    "chunks": ["반찬", "좀 더", "주세요."],
+    "cloze": null
+  },
+  {
+    "id": "caf_01",
+    "island": "cafeteria",
+    "ko": "아이스 아메리카노 한 잔 주세요.",
+    "pron": null,
+    "rom": "aiseu amerikano han jan juseyo.",
+    "es": "Un café americano con hielo, por favor.",
+    "chunks": ["아이스 아메리카노", "한 잔", "주세요."],
+    "cloze": null
+  },
+  {
+    "id": "caf_02",
+    "island": "cafeteria",
+    "ko": "포장해 주세요.",
+    "pron": null,
+    "rom": "pojanghae juseyo.",
+    "es": "Para llevar, por favor.",
+    "chunks": ["포장해", "주세요."],
+    "cloze": null
+  },
+  {
+    "id": "con_01",
+    "island": "conveniencia",
+    "ko": "이거 전자레인지에 데워 주세요.",
+    "pron": null,
+    "rom": "igeo jeonjareinjie dewo juseyo.",
+    "es": "Por favor, caliénteme esto en el microondas.",
+    "chunks": ["이거", "전자레인지에", "데워 주세요."],
+    "cloze": {
+      "stem": "전자레인지",
+      "target": "에",
+      "distractors": ["에서", "를", "도"]
+    }
+  },
+  {
+    "id": "con_02",
+    "island": "conveniencia",
+    "ko": "봉투는 필요 없어요.",
+    "pron": "봉투는 피료 업써요.",
+    "rom": "bongtuneun piryo eopseoyo.",
+    "es": "No necesito bolsa.",
+    "chunks": ["봉투는", "필요", "없어요."],
+    "cloze": {
+      "stem": "봉투",
+      "target": "는",
+      "distractors": ["은", "를", "가"]
+    }
+  },
+  {
+    "id": "com_01",
+    "island": "compras",
+    "ko": "이거 입어 봐도 돼요?",
+    "pron": "이거 이버 봐도 돼요?",
+    "rom": "igeo ibeo bwado dwaeyo?",
+    "es": "¿Puedo probarme esto?",
+    "chunks": ["이거", "입어 봐도", "돼요?"],
+    "cloze": null
+  },
+  {
+    "id": "com_02",
+    "island": "compras",
+    "ko": "텍스 프리 돼요?",
+    "pron": null,
+    "rom": "tekseu peuri dwaeyo?",
+    "es": "¿Tienen devolución de impuestos (Tax-Free)?",
+    "chunks": ["텍스 프리", "돼요?"],
+    "cloze": null
+  },
+  {
+    "id": "ale_01",
+    "island": "alergias",
+    "ko": "안 맵게 해 주세요.",
+    "pron": "안 맵께 해 주세요.",
+    "rom": "an maepge hae juseyo.",
+    "es": "Por favor, hágalo sin picante.",
+    "chunks": ["안 맵게", "해 주세요."],
+    "cloze": null
+  },
+  {
+    "id": "ale_02",
+    "island": "alergias",
+    "ko": "고수는 빼 주세요.",
+    "pron": null,
+    "rom": "gosuneun ppae juseyo.",
+    "es": "Por favor, quítele el cilantro.",
+    "chunks": ["고수는", "빼 주세요."],
+    "cloze": {
+      "stem": "고수",
+      "target": "는",
+      "distractors": ["은", "를", "에"]
+    }
+  },
+  {
+    "id": "far_01",
+    "island": "farmacia",
+    "ko": "머리가 너무 아파요.",
+    "pron": null,
+    "rom": "meoriga neomu apayo.",
+    "es": "Me duele mucho la cabeza.",
+    "chunks": ["머리가", "너무", "아파요."],
+    "cloze": {
+      "stem": "머리",
+      "target": "가",
+      "distractors": ["이", "를", "는"]
+    }
+  }
+]

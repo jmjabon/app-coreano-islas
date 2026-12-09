@@ -1,0 +1,163 @@
+[
+  {
+    "id": "rp_cafeteria",
+    "title": "En una Cafetería de Seúl",
+    "icon": "☕",
+    "context": "Pides un café helado para tomar allí y preguntas por la clave del Wi-Fi.",
+    "lines": [
+      {
+        "role": "npc",
+        "speaker": "Barista",
+        "pitch": 1.15,
+        "ko": "어서 오세요! 주문하시겠어요?",
+        "pron": "어서 오세요! 주무나시게써요?",
+        "rom": "eoseo oseyo! jumunhasigesseoyo?",
+        "es": "¡Bienvenido! ¿Desea ordenar?"
+      },
+      {
+        "role": "user",
+        "speaker": "Tú",
+        "pitch": 0.95,
+        "ko": "네, 아이스 아메리카노 한 잔 주세요.",
+        "pron": null,
+        "rom": "ne, aiseu amerikano han jan juseyo.",
+        "es": "Sí, un café americano helado, por favor."
+      },
+      {
+        "role": "npc",
+        "speaker": "Barista",
+        "pitch": 1.15,
+        "ko": "드시고 가세요, 아니면 포장해 드릴까요?",
+        "pron": null,
+        "rom": "deusigo gaseyo, animyeon pojanghae deurilkkayo?",
+        "es": "¿Lo toma aquí o se lo preparo para llevar?"
+      },
+      {
+        "role": "user",
+        "speaker": "Tú",
+        "pitch": 0.95,
+        "ko": "먹고 갈게요. 혹시 와이파이 비밀번호가 뭐예요?",
+        "pron": "먹꼬 갈께요. 혹씨 와이파이 비밀버노가 뭐예요?",
+        "rom": "meokgo galgeyo. hoksi waipai bimilbeonhoga mwoyeyo?",
+        "es": "Lo tomo aquí. Por cierto, ¿cuál es la contraseña del Wi-Fi?"
+      },
+      {
+        "role": "npc",
+        "speaker": "Barista",
+        "pitch": 1.15,
+        "ko": "영수증 아래에 적혀 있어요. 진동벨 울리면 오세요!",
+        "pron": "영수증 아래에 저켜 이써요. 진동벨 울리면 오세요!",
+        "rom": "yeongsujeung araee jeokyeo isseoyo. jindongbel ullimyeon oseyo!",
+        "es": "Está escrita abajo en el ticket. ¡Venga cuando vibre el avisador!"
+      }
+    ],
+    "questions": [
+      {
+        "question": "¿Qué pregunta exactamente el barista en su segunda intervención?",
+        "options": [
+          "Si quiere el café grande o pequeño",
+          "Si lo va a tomar en el local o para llevar",
+          "Si quiere pagar con tarjeta o efectivo"
+        ],
+        "answerIndex": 1,
+        "explanation": "«드시고 가세요, 아니면 포장해 드릴까요?» significa literalmente '¿Lo toma y se va (aquí), o se lo pongo para llevar?'."
+      },
+      {
+        "question": "¿Dónde está escrita la contraseña del Wi-Fi?",
+        "options": [
+          "En la pared junto a la puerta",
+          "En la parte inferior del ticket de compra",
+          "En el reverso del avisador (vibrador)"
+        ],
+        "answerIndex": 1,
+        "explanation": "«영수증 아래에 적혀 있어요» indica que está escrita debajo en el ticket (영수증)."
+      },
+      {
+        "question": "¿Cómo sabrás que tu café está listo?",
+        "options": [
+          "Te llamarán por tu nombre en voz alta",
+          "Vibrará el avisador (진동벨)",
+          "Te lo llevarán directamente a la mesa"
+        ],
+        "answerIndex": 1,
+        "explanation": "En Corea casi todas las cafeterías entregan un avisador inalámbrico (진동벨) que vibra y parpadea cuando el pedido está listo."
+      }
+    ]
+  },
+  {
+    "id": "rp_conveniencia",
+    "title": "Tienda 24h (CU / GS25)",
+    "icon": "🏪",
+    "context": "Compras un dosirak (bandeja de comida) y una bebida en un convenience store.",
+    "lines": [
+      {
+        "role": "user",
+        "speaker": "Tú",
+        "pitch": 0.95,
+        "ko": "안녕하세요. 이거 전자레인지에 데워 주세요.",
+        "pron": "안녕하세요. 이거 전자레인지에 데워 주세요.",
+        "rom": "annyeonghaseyo. igeo jeonjareinjie dewo juseyo.",
+        "es": "Hola. Por favor, caliénteme esto en el microondas."
+      },
+      {
+        "role": "npc",
+        "speaker": "Dependiente",
+        "pitch": 1.12,
+        "ko": "네, 알겠습니다. 봉투 필요하세요?",
+        "pron": "네, 알겠씀니다. 봉투 피료하세요?",
+        "rom": "ne, algesseumnida. bongtu piryohaseyo?",
+        "es": "Sí, entendido. ¿Necesita bolsa?"
+      },
+      {
+        "role": "user",
+        "speaker": "Tú",
+        "pitch": 0.95,
+        "ko": "아니요, 괜찮아요. 젓가락 하나만 주세요.",
+        "pron": "아니요, 괜차나요. 젇까락 하나만 주세요.",
+        "rom": "aniyo, gwaenchanayo. jeotgarak hanaman juseyo.",
+        "es": "No, así está bien. Deme solo un par de palillos, por favor."
+      },
+      {
+        "role": "npc",
+        "speaker": "Dependiente",
+        "pitch": 1.12,
+        "ko": "여기 있습니다. 카드로 결제하시겠어요?",
+        "pron": "여기 있씀니다. 카드로 결제하시게써요?",
+        "rom": "yeogi isseumnida. kadeuro gyeoljehasigesseoyo?",
+        "es": "Aquí tiene. ¿Va a pagar con tarjeta?"
+      }
+    ],
+    "questions": [
+      {
+        "question": "¿Qué pide el cliente que hagan con su comida?",
+        "options": [
+          "Que la envuelvan para regalo",
+          "Que la calienten en el microondas",
+          "Que le quiten la salsa picante"
+        ],
+        "answerIndex": 1,
+        "explanation": "«전자레인지에 데워 주세요» significa 'caliéntelo en el microondas, por favor'."
+      },
+      {
+        "question": "¿Qué acepta o pide finalmente el cliente?",
+        "options": [
+          "Una bolsa grande y una cuchara",
+          "Solo unos palillos, sin bolsa",
+          "Dos bolsas de plástico"
+        ],
+        "answerIndex": 1,
+        "explanation": "Rechaza la bolsa («아니요, 괜찮아요») y pide solo un par de palillos («젓가락 하나만 주세요»)."
+      },
+      {
+        "question": "¿Qué pregunta el dependiente al final?",
+        "options": [
+          "Si tiene tarjeta de puntos",
+          "Si va a pagar con tarjeta",
+          "Si quiere el ticket"
+        ],
+        "answerIndex": 1,
+        "explanation": "«카드로 결제하시겠어요?» significa '¿Pagará con tarjeta?'."
+      }
+    ]
+  }
+]
