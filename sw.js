@@ -4,7 +4,7 @@ const PRECACHE_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icon.png',
+  './icon.jpg',
   './js/app.js',
   './js/storage.js',
   './js/audio.js',
